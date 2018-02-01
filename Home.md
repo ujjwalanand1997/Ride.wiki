@@ -3,13 +3,14 @@
 It is an android based project, mainly giving some google map features.
 Ride is capable of getting **REALTIME LOCATION** of different users, and also having other **MAPS** features like navigation to different location.
 
-
+![logo](https://github.com/ujjwalanand1997/Ride/blob/master/ScreenShots/ic_launcher.png?raw=true)
 
 ## Getting Started
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
-![Splash](https://drive.google.com/open?id=1GMYzCra7axOd8Hu4n5ODs3ZGy5T6GUY-)
+<img src="https://github.com/ujjwalanand1997/Ride/blob/master/ScreenShots/Screenshot_20180131-225838.png?raw=true" width="300">  <img src="https://github.com/ujjwalanand1997/Ride/blob/master/ScreenShots/Screenshot_20180131-225851.png?raw=true" width="300">  <img src="https://github.com/ujjwalanand1997/Ride/blob/master/ScreenShots/Screenshot_20180131-225856.png?raw=true" width="300">
+
 
 ### Prerequisites
 
