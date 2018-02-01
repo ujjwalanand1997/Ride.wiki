@@ -9,6 +9,8 @@ Ride is capable of getting **REALTIME LOCATION** of different users, and also ha
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
+![Splash](https://drive.google.com/open?id=1GMYzCra7axOd8Hu4n5ODs3ZGy5T6GUY-)
+
 ### Prerequisites
 
 The whole project was made on **Android Studio**. So you need to have a knowlegde of android app development on Android Studio.
