@@ -9,41 +9,17 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Prerequisites
 
-What things you need to install the software and how to install them
-
-```
-Give examples
-```
+The whole project was made on **Android Studio**. So you need to have a knowlegde of android app development on Android Studio.
+The Major Syntax must be known.
 
 ### Installing
 
-A step by step series of examples that tell you have to get a development env running
+[Download Android Studio](https://developer.android.com/studio/index.html)
 
-Say what the step will be
-
-```
-Give the example
-```
-
-And repeat
-
-```
-until finished
-```
-
-End with an example of getting some data out of the system or using it for a little demo
+Search for SDK Tool also. 
 
 ## Running the tests
-
-Explain how to run the automated tests for this system
-
-### Break down into end to end tests
-
-Explain what these tests test and why
-
-```
-Give an example
-```
+If you want to use the code in your project. Just include the java and resource file to your System. and Check the Android Manifest files to Fill the required **API Keys**.
 
 ### And coding style tests
 
@@ -73,9 +49,7 @@ We use [SemVer](http://semver.org/) for versioning. For the versions available, 
 
 ## Authors
 
-* **Billie Thompson** - *Initial work* - [PurpleBooth](https://github.com/PurpleBooth)
-
-See also the list of [contributors](https://github.com/your/project/contributors) who participated in this project.
+* **Ujjwal Anand** - *Include all works* - [linkedin](https://www.linkedin.com/in/ujjwal-anand-653623151/)
 
 ## License
 
