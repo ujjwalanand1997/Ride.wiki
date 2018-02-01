@@ -3,6 +3,8 @@
 It is an android based project, mainly giving some google map features.
 Ride is capable of getting **REALTIME LOCATION** of different users, and also having other **MAPS** features like navigation to different location.
 
+
+
 ## Getting Started
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
