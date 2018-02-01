@@ -1,6 +1,7 @@
-# Project Title
+## Ride
 
-One Paragraph of project description goes here
+It is an android based project, mainly giving some google map features.
+Ride is capable of getting **REALTIME LOCATION** of different users, and also having other **MAPS** features like navigation to different location.
 
 ## Getting Started
 
